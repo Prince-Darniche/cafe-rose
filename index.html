@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAFE ROSE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <h1 class="logo">CAFE <span>ROSE</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">A propos</a></li>
+                    <li><a href="#">Commander</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+    <img src="a10.jpg" alt="image de présentation café">
+    </section>
+    <section class="content-section">
+        <div class="form-section">
+            <h2>Formulaire d'inscription</h2>
+            <form action="" method="post">
+                <label for="nom">Nom :</label>
+                <input type="text" name="nom" id="nom" required>
+
+                <label for="prenom">Prénom :</label>
+                <input type="text" name="prenom" id="prenom" required>
+
+                <label for="adresse">Adresse :</label>
+                <input type="text" name="adresse" id="adresse" required>
+
+                <label for="telephone">Télephone :</label>
+                <input type="tel" name="telephone" id="telephone" required>
+
+                <label for="email">E-mail :</label>
+                <input type="email" name="email" id="email" required>
+
+                <label for="password">Mot de passe :</label>
+                <input type="password" name="password" id="password" required>
+
+                <label for="cpassword">Confirmer le mot de passe :</label>
+                <input type="password" name="cpassword" id="cpassword" required>
+
+                <button type="submit">S'inscrire :</button>
+            </form>
+        </div>
+        <div class="video-section">
+            <video controls autoplay muted>
+                <source src="formation.mp4">
+                Votre navigateur ne supporte pas la vidéo.
+            </video>
+        </div>
+    </section>
+    <footer>Ce site a été réalisé dans le cadre d'un TP en SEO-2026</footer>
+</body>
+</html>
